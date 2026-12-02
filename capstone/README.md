@@ -7,9 +7,9 @@ paths that were never executed by the four existing libpng fuzz targets.
 |---|---|
 | harness/ | libpng_transforms2_fuzzer.cc (goes in libpng/contrib/oss-fuzz/) |
 | oss-fuzz-changes/ | build.sh diff (adds the target) and Dockerfile diff (uses the local build.sh) |
-| coverage/ | llvm-cov HTML reports: 4 baselines + transforms2_after (untar, open index.html) |
+| coverage/ | llvm-cov HTML reports: baselines for transformations, colormap, readapi + transforms2_after (read-target numbers are in report section 3.4) (untar, open index.html) |
 | campaign/ | libFuzzer logs for session 1 (not counted) and session 2 (79.9 CPU-hours) |
-| triage/ | timing/perf scripts, times.tsv, slow and timeout inputs, z0/z88 scaling inputs |
+| triage/ | timing/perf scripts, times.tsv, slow and timeout inputs, minimized inputs (no_ztxt, notransforms, z0/z88) |
 
 ## Reproduce
 
