@@ -1,0 +1,11 @@
+diff --git a/projects/libpng/Dockerfile b/projects/libpng/Dockerfile
+index 2db7785..64ffb45 100644
+--- a/projects/libpng/Dockerfile
++++ b/projects/libpng/Dockerfile
+@@ -20,5 +20,5 @@ RUN apt-get update && \
+ 
+ RUN git clone --depth 1 https://github.com/madler/zlib.git
+ RUN git clone -b master --depth 1 https://github.com/pnggroup/libpng.git
+-RUN cp libpng/contrib/oss-fuzz/build.sh $SRC
++RUN printf '#!/bin/bash -eu\nexec bash $SRC/libpng/contrib/oss-fuzz/build.sh\n' > $SRC/build.sh && chmod +x $SRC/build.sh
+ WORKDIR libpng

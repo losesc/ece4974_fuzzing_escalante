@@ -1,0 +1,14 @@
+diff --git a/contrib/oss-fuzz/build.sh b/contrib/oss-fuzz/build.sh
+index 420a25b9e..e4af1df03 100755
+--- a/contrib/oss-fuzz/build.sh
++++ b/contrib/oss-fuzz/build.sh
+@@ -39,7 +39,8 @@ make -j$(nproc) libpng16.la
+ for f in libpng_read_fuzzer \
+          libpng_colormap_fuzzer \
+          libpng_readapi_fuzzer \
+-         libpng_transformations_fuzzer;
++         libpng_transformations_fuzzer \
++         libpng_transforms2_fuzzer;
+ do
+     # Build the fuzzer.
+     $CXX $CXXFLAGS -std=c++11 -I. \
