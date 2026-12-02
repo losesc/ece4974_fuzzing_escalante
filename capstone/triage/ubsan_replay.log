@@ -1,0 +1,14 @@
+INFO: Running with entropic power schedule (0xFF, 100).
+INFO: Seed: 3585106519
+INFO: Loaded 1 modules   (6463 inline 8-bit counters): 6463 [0x55a16efec480, 0x55a16efeddbf), 
+INFO: Loaded 1 PC tables (6463 PCs): 6463 [0x55a16efeddc0,0x55a16f0071b0), 
+INFO:     3371 files found in /home/cesca/capstone/campaign/corpus_min/
+INFO: -max_len is not provided; libFuzzer will not generate inputs larger than 1040447 bytes
+INFO: seed corpus: files: 3371 min: 1b max: 1040447b total: 7981069b rss: 27Mb
+pngrutil.c:173:9: runtime error: unsigned integer overflow: 134349327 - 421075226 cannot be represented in type 'unsigned int'
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior pngrutil.c:173:9 
+pngrutil.c:167:9: runtime error: unsigned integer overflow: 224020556 - 1094795585 cannot be represented in type 'unsigned int'
+SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior pngrutil.c:167:9 
+#3372	INITED cov: 2231 ft: 11565 corp: 3288/7773Kb exec/s: 1124 rss: 48Mb
+#3372	DONE   cov: 2231 ft: 11565 corp: 3288/7773Kb lim: 1040447 exec/s: 1124 rss: 48Mb
+Done 3372 runs in 3 second(s)
