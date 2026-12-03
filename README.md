@@ -26,3 +26,6 @@ was resolved.
 ## Milestone status
 
 - Milestone 1 - toolchain ready
+- Milestone 2 - Completed
+- Milestone 3 - Completed
+- Capstone - Completed
