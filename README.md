@@ -10,6 +10,8 @@ Los Escalante, Fall 2026.
 - AFL++ 5.03c, built from source, LLVM-PCGUARD mode
 - Sanitizers: AddressSanitizer, UndefinedBehaviorSanitizer
 
+*CAPSTONE ENVIRONMENT CHANGED, REPORT INCLUDES SPECIFICS*
+
 ## Contents
 
 ### `milestone1/`- Toolchain ready
